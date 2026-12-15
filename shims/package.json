@@ -8,7 +8,7 @@
     "check-es5": "node scripts/check-es5.mjs"
   },
   "devDependencies": {
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "typescript": "5.9.3"
   }
 }
